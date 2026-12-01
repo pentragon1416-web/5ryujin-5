@@ -1,0 +1,19 @@
+{
+    "name": "Goryujin.AI.OpeningSuite.Editor",
+    "rootNamespace": "Goryujin.AI.OpeningSuite",
+    "references": [
+        "Goryujin.GameCore",
+        "Goryujin.AI"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

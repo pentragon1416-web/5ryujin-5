@@ -1,0 +1,78 @@
+{
+  "fixtureFormatVersion": "goryujin-rule-fixture-v1",
+  "rulesVersion": "goryujin-rules-v1",
+  "id": "current-implementation-legal-opening-001",
+  "status": "approved",
+  "source": "Assets/Scripts/MoveDataLoader.cs mdList",
+  "description": "Player 1とPlayer 2がP駒で龍を開始し、交互に2手ずつ接続する合法な開始棋譜。",
+  "moves": [
+    {
+      "turn": 0,
+      "player": false,
+      "pieceType": "P",
+      "rotation": 180,
+      "flipped": false,
+      "x": 26,
+      "y": 1,
+      "touchdown": false
+    },
+    {
+      "turn": 1,
+      "player": true,
+      "pieceType": "P",
+      "rotation": 0,
+      "flipped": false,
+      "x": 14,
+      "y": 28,
+      "touchdown": false
+    },
+    {
+      "turn": 2,
+      "player": false,
+      "pieceType": "W",
+      "rotation": 270,
+      "flipped": false,
+      "x": 27,
+      "y": 4,
+      "touchdown": false
+    },
+    {
+      "turn": 3,
+      "player": true,
+      "pieceType": "V",
+      "rotation": 0,
+      "flipped": false,
+      "x": 15,
+      "y": 25,
+      "touchdown": false
+    },
+    {
+      "turn": 4,
+      "player": false,
+      "pieceType": "V",
+      "rotation": 90,
+      "flipped": false,
+      "x": 30,
+      "y": 6,
+      "touchdown": false
+    },
+    {
+      "turn": 5,
+      "player": true,
+      "pieceType": "V",
+      "rotation": 180,
+      "flipped": false,
+      "x": 18,
+      "y": 23,
+      "touchdown": false
+    }
+  ],
+  "expected": {
+    "allMovesLegal": true,
+    "nextPlayer": false,
+    "winner": null,
+    "player1Depth": 0,
+    "player2Depth": 0,
+    "occupiedCellCount": 30
+  }
+}

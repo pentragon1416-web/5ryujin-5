@@ -1,0 +1,23 @@
+{
+    "name": "Goryujin.GameCore.Tests",
+    "rootNamespace": "Goryujin.GameCore.Tests",
+    "references": [
+        "Goryujin.GameCore"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false,
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ]
+}

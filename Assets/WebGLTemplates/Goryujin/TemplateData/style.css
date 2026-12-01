@@ -1,0 +1,21 @@
+html, body { width: 100%; height: 100%; padding: 0; margin: 0; overflow: hidden; background: #000 }
+#unity-container { position: absolute }
+#unity-container.unity-desktop { left: 50%; top: 50%; width: {{{ WIDTH }}}px; height: {{{ HEIGHT }}}px; transform: translate(-50%, -50%) scale(var(--unity-fit-scale, 1)); transform-origin: center }
+#unity-container.unity-mobile { position: fixed; left: var(--unity-fit-left, 50%); top: var(--unity-fit-top, 50%); width: var(--unity-fit-width, 100vw); height: var(--unity-fit-height, 56.25vw); transform: translate(-50%, -50%); transform-origin: center }
+#unity-canvas { display: block; background: {{{ BACKGROUND_COLOR }}} }
+.unity-mobile #unity-canvas { width: 100%; height: 100% }
+#unity-loading-bar { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: none }
+#unity-logo { width: 154px; height: 130px; background: url('unity-logo-{{{ SPLASH_SCREEN_STYLE.toLowerCase() }}}.png') no-repeat center }
+#unity-progress-bar-empty { width: 141px; height: 18px; margin-top: 10px; margin-left: 6.5px; background: url('progress-bar-empty-{{{ SPLASH_SCREEN_STYLE.toLowerCase() }}}.png') no-repeat center }
+#unity-progress-bar-full { width: 0%; height: 18px; margin-top: 10px; background: url('progress-bar-full-{{{ SPLASH_SCREEN_STYLE.toLowerCase() }}}.png') no-repeat center }
+#unity-footer { position: absolute; inset: 0; pointer-events: none; z-index: 20 }
+.unity-mobile #unity-footer { display: none }
+#unity-webgl-logo, #unity-build-title { display: none }
+#unity-fullscreen-button { cursor: pointer; pointer-events: auto; position: absolute; right: 28px; bottom: 10px; width: 38px; height: 38px; background: url('fullscreen-button.png') no-repeat center / 38px 38px; z-index: 10 }
+#unity-container:fullscreen,
+#unity-container:-webkit-full-screen { left: 0; top: 0; width: 100vw; height: 100vh; transform: none !important; background: #008000 }
+#unity-container:fullscreen #unity-canvas,
+#unity-container:-webkit-full-screen #unity-canvas { position: absolute; left: 50%; top: 50%; width: min(100vw, 177.7778vh) !important; height: min(100vh, 56.25vw) !important; transform: translate(-50%, -50%) }
+#unity-container:fullscreen #unity-fullscreen-button,
+#unity-container:-webkit-full-screen #unity-fullscreen-button { right: 10px }
+#unity-warning { position: absolute; left: 50%; top: 5%; transform: translate(-50%); background: white; padding: 10px; display: none }

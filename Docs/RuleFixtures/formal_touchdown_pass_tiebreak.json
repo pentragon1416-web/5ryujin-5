@@ -1,0 +1,84 @@
+{
+  "fixtureFormatVersion": "goryujin-rule-fixture-v1",
+  "rulesVersion": "goryujin-rules-v1",
+  "id": "formal-touchdown-pass-tiebreak-001",
+  "status": "approved",
+  "description": "両者が同じ深さへtdを置いた後、合法手がある状態で4回連続パスし、同点規則によりPlayer 2が勝つ代表棋譜。",
+  "actions": [
+    {
+      "actionType": "place",
+      "turn": 0,
+      "player": false,
+      "pieceType": "P",
+      "rotation": 180,
+      "flipped": false,
+      "x": 26,
+      "y": 1,
+      "touchdown": false
+    },
+    {
+      "actionType": "place",
+      "turn": 1,
+      "player": true,
+      "pieceType": "P",
+      "rotation": 0,
+      "flipped": false,
+      "x": 14,
+      "y": 28,
+      "touchdown": false
+    },
+    {
+      "actionType": "place",
+      "turn": 2,
+      "player": false,
+      "pieceType": "td",
+      "rotation": 0,
+      "flipped": false,
+      "x": 26,
+      "y": 4,
+      "touchdown": true
+    },
+    {
+      "actionType": "place",
+      "turn": 3,
+      "player": true,
+      "pieceType": "td",
+      "rotation": 180,
+      "flipped": false,
+      "x": 14,
+      "y": 25,
+      "touchdown": true
+    },
+    {
+      "actionType": "pass",
+      "turn": 4,
+      "player": false
+    },
+    {
+      "actionType": "pass",
+      "turn": 5,
+      "player": true
+    },
+    {
+      "actionType": "pass",
+      "turn": 6,
+      "player": false
+    },
+    {
+      "actionType": "pass",
+      "turn": 7,
+      "player": true
+    }
+  ],
+  "expected": {
+    "allActionsLegal": true,
+    "winner": "Player2",
+    "terminationReason": "fourConsecutivePasses",
+    "player1Depth": 5,
+    "player2Depth": 5,
+    "consecutivePasses": 4,
+    "occupiedCellCount": 10,
+    "player1StartingPRemoved": true,
+    "player2StartingPRemoved": true
+  }
+}

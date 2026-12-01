@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: goryujin
+      POSTGRES_USER: goryujin
+      POSTGRES_PASSWORD: change-me
+    ports:
+      - "5432:5432"
+    volumes:
+      - goryujin-postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U goryujin -d goryujin"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  goryujin-postgres:
